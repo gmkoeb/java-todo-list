@@ -8,10 +8,11 @@
 		<version>3.5.7</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
+
 	<groupId>com.utfpr.todo</groupId>
 	<artifactId>todoList</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>todo</name>
+	<name>Todo Application</name>
 	<description>TODO list API using spring webflux</description>
 	<url/>
 	<licenses>
@@ -56,6 +57,9 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
+				<configuration>
+					<mainClass>com.utfpr.todo.TodoApplication</mainClass>
+				</configuration>
 			</plugin>
 		</plugins>
 	</build>
